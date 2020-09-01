@@ -1,5 +1,4 @@
-## Estructura del trabajo
-A continuación, se explicará la estructura del documento a entregar:
+# A continuación, se explicará la estructura del documento a entregar:
 ## Caratula:
 Institución.
 * Carrera.
